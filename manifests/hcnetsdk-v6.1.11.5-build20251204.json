@@ -1,0 +1,45 @@
+{
+  "sdk": "Hikvision HCNetSDK",
+  "version": "V6.1.11.5_build20251204",
+  "observed_on": "2026-06-21",
+  "payloads_not_included": true,
+  "architectures": [
+    {
+      "name": "arm64",
+      "os": "linux",
+      "archive_label": "HCNetSDKV6.1.11.5_build20251204_ArmLinux64_ZH_20260320152158.zip",
+      "archive_size_bytes": 41413401,
+      "sha256": "68A198C7327C342E5187D8A29DD16EC742364C5225256172A71F105B3472C5E9",
+      "expected_files": [
+        "include/HCNetSDK.h",
+        "include/DataType.h",
+        "include/DecodeCardSdk.h",
+        "include/plaympeg4.h",
+        "lib/libhcnetsdk.so",
+        "lib/libPlayCtrl.so",
+        "lib/HCNetSDKCom"
+      ]
+    },
+    {
+      "name": "x86_64",
+      "os": "linux",
+      "archive_label": "HCNetSDKV6.1.11.5_build20251204_linux64_ZH_20260320152102.zip",
+      "archive_size_bytes": 63381325,
+      "sha256": "D1706A7A1D18130B9660D4235DACFDD24F2CFCB5F31506E574406EFABA248BB9",
+      "expected_files": [
+        "include/HCNetSDK.h",
+        "include/DataType.h",
+        "include/DecodeCardSdk.h",
+        "include/plaympeg4.h",
+        "lib/libhcnetsdk.so",
+        "lib/libPlayCtrl.so",
+        "lib/HCNetSDKCom"
+      ]
+    }
+  ],
+  "notes": [
+    "This manifest records observed package metadata only.",
+    "It does not grant redistribution rights for Hikvision SDK files.",
+    "Users must obtain SDK packages from official Hikvision channels."
+  ]
+}
